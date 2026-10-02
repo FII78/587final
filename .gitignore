@@ -1,0 +1,22 @@
+# Local operating-system files
+.DS_Store
+._*
+
+# Python environments and generated caches
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+
+# Local credentials and machine configuration
+.env
+.env.*
+!.env.example
+.aws/
+
+# Reproducible exports and local history safety copies
+/build/
+/.history-backups/
