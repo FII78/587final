@@ -1,0 +1,63 @@
+{
+  "policies": {
+    "direct": [
+      "cues",
+      0,
+      [
+        512,
+        1408,
+        1792
+      ]
+    ],
+    "regular": [
+      "cues",
+      0,
+      [
+        896,
+        1792
+      ]
+    ],
+    "current_status": [
+      "cues",
+      0,
+      [
+        512,
+        896,
+        1664
+      ]
+    ],
+    "fit_clock": [
+      "cues",
+      0,
+      [
+        640,
+        1152,
+        2304
+      ]
+    ],
+    "target_cue": [
+      "cues",
+      1,
+      [
+        896,
+        1664
+      ]
+    ],
+    "blind_cue": [
+      "blind",
+      1,
+      [
+        768,
+        1664
+      ]
+    ],
+    "first_three": [
+      "cues",
+      3,
+      []
+    ]
+  },
+  "n": 800,
+  "protocol_sha256": "0b670f160830ea3f27a6bcd1d12e2ca7efc9d2d39ef53f7a81aac1f1b90b583e",
+  "fit_keys_sha256": "ddb1328098841b5cda0516496143298f1311326799cae670acaa90edb1bc87b5"
+}
