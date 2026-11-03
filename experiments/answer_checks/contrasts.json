@@ -1,0 +1,224 @@
+{
+  "source": {
+    "direct": {
+      "net_gain_points": 0.5391831006721324,
+      "interval_points": [
+        0.008764153497004889,
+        1.039406386092038
+      ],
+      "mean_gain_tokens": 31.9375,
+      "interval_tokens": [
+        0.5500000000000008,
+        61.19137499999991
+      ],
+      "mean_tokens_by_model": {
+        "source": 31.9375
+      }
+    },
+    "regular": {
+      "net_gain_points": 1.0909858292973738,
+      "interval_points": [
+        0.6118815485829189,
+        1.5555710866050316
+      ],
+      "mean_gain_tokens": 64.6225,
+      "interval_tokens": [
+        36.7319375,
+        90.252625
+      ],
+      "mean_tokens_by_model": {
+        "source": 64.6225
+      }
+    },
+    "current_status": {
+      "net_gain_points": -0.041910670760659685,
+      "interval_points": [
+        -0.2834272616590891,
+        0.1924739484524015
+      ],
+      "mean_gain_tokens": -2.4825,
+      "interval_tokens": [
+        -16.5678125,
+        11.252749999999995
+      ],
+      "mean_tokens_by_model": {
+        "source": -2.4825
+      }
+    },
+    "fit_clock": {
+      "net_gain_points": -0.004093993014888207,
+      "interval_points": [
+        -0.6113022624778015,
+        0.5820689213826135
+      ],
+      "mean_gain_tokens": -0.2425,
+      "interval_tokens": [
+        -36.15,
+        34.73862499999998
+      ],
+      "mean_tokens_by_model": {
+        "source": -0.2425
+      }
+    },
+    "target_cue": {
+      "net_gain_points": 0.0,
+      "interval_points": [
+        0.0,
+        0.0
+      ],
+      "mean_gain_tokens": 0.0,
+      "interval_tokens": [
+        0.0,
+        0.0
+      ],
+      "mean_tokens_by_model": {
+        "source": 0.0
+      }
+    },
+    "blind_cue": {
+      "net_gain_points": 0.38812742025682423,
+      "interval_points": [
+        0.12584007167278558,
+        0.6739967955986031
+      ],
+      "mean_gain_tokens": 22.99,
+      "interval_tokens": [
+        7.544625,
+        39.36081249999999
+      ],
+      "mean_tokens_by_model": {
+        "source": 22.99
+      }
+    },
+    "first_three": {
+      "net_gain_points": 1.275131102740232,
+      "interval_points": [
+        0.3119762410589282,
+        2.3670829043050374
+      ],
+      "mean_gain_tokens": 75.53,
+      "interval_tokens": [
+        18.471625,
+        138.610125
+      ],
+      "mean_tokens_by_model": {
+        "source": 75.53
+      }
+    }
+  },
+  "external": {
+    "direct": {
+      "net_gain_points": 0.8256576056059333,
+      "interval_points": [
+        0.2391378678471951,
+        1.4131154145958271
+      ],
+      "mean_gain_tokens": 18.6220703125,
+      "interval_tokens": [
+        5.484936523437501,
+        31.3896728515625
+      ],
+      "mean_tokens_by_model": {
+        "qwen3_32b": -17.259765625,
+        "qwq": 54.50390625
+      }
+    },
+    "regular": {
+      "net_gain_points": 2.4650657508184484,
+      "interval_points": [
+        1.9198904283852551,
+        3.063967759543405
+      ],
+      "mean_gain_tokens": 55.59765625,
+      "interval_tokens": [
+        44.1004150390625,
+        67.20100097656248
+      ],
+      "mean_tokens_by_model": {
+        "qwen3_32b": 41.611328125,
+        "qwq": 69.583984375
+      }
+    },
+    "current_status": {
+      "net_gain_points": -0.6260951794568039,
+      "interval_points": [
+        -1.0694101276058254,
+        -0.1904170117602144
+      ],
+      "mean_gain_tokens": -14.12109375,
+      "interval_tokens": [
+        -23.8552734375,
+        -4.312133789062505
+      ],
+      "mean_tokens_by_model": {
+        "qwen3_32b": -29.759765625,
+        "qwq": 1.517578125
+      }
+    },
+    "fit_clock": {
+      "net_gain_points": 0.41172469304666315,
+      "interval_points": [
+        -0.09788419824820584,
+        0.9493885125193754
+      ],
+      "mean_gain_tokens": 9.2861328125,
+      "interval_tokens": [
+        -2.197509765625,
+        21.21892089843748
+      ],
+      "mean_tokens_by_model": {
+        "qwen3_32b": -5.216796875,
+        "qwq": 23.7890625
+      }
+    },
+    "target_cue": {
+      "net_gain_points": 0.0,
+      "interval_points": [
+        0.0,
+        0.0
+      ],
+      "mean_gain_tokens": 0.0,
+      "interval_tokens": [
+        0.0,
+        0.0
+      ],
+      "mean_tokens_by_model": {
+        "qwen3_32b": 0.0,
+        "qwq": 0.0
+      }
+    },
+    "blind_cue": {
+      "net_gain_points": 1.2142176429811309,
+      "interval_points": [
+        0.8006361244027711,
+        1.6886325691925694
+      ],
+      "mean_gain_tokens": 27.3857421875,
+      "interval_tokens": [
+        18.172412109375,
+        37.495556640625
+      ],
+      "mean_tokens_by_model": {
+        "qwen3_32b": 4.099609375,
+        "qwq": 50.671875
+      }
+    },
+    "first_three": {
+      "net_gain_points": -2.7731340220380307,
+      "interval_points": [
+        -3.75495370114911,
+        -1.612361708459856
+      ],
+      "mean_gain_tokens": -62.5458984375,
+      "interval_tokens": [
+        -82.496142578125,
+        -36.630859375
+      ],
+      "mean_tokens_by_model": {
+        "qwen3_32b": -82.77734375,
+        "qwq": -42.314453125
+      }
+    }
+  },
+  "passed": false
+}
