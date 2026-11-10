@@ -1,0 +1,16 @@
+{
+  "clocks": {
+    "qwen3_32b": [
+      384,
+      640,
+      896
+    ],
+    "qwq": [
+      512,
+      896,
+      1280
+    ]
+  },
+  "protocol_sha256": "06b005085b897fc04c05cf6905fdd67ac6b58e805017052b454e5f3f90ca7051",
+  "development_sha256": "9961a6a683c9daa5d71eb0079179eab22f5e081f612a4d3e9d2f817948fa5878"
+}
