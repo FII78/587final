@@ -1,0 +1,93 @@
+{
+  "repo": "reasoning-degeneration-dev/t1-full-l3p1-8b-it-4arg-s1-base",
+  "revision": "713c47ec30f9d68057553779602b4b1ceb244f4f",
+  "sha256": "613cdf58d03a7ee8307ce18142f50080cc6ec53ef99967e7294a3e8d04976e6c",
+  "prior_overlap": [],
+  "puzzles": 50,
+  "traces": 200,
+  "with_candidates": 111,
+  "with_answer_tag": 58,
+  "total_tokens": 2479242,
+  "metrics": {
+    "blind_guarded": {
+      "saved_pct": 0.6103478401866377,
+      "early": 10,
+      "calls": 280,
+      "gap_points": 0.11225205123178777,
+      "gap_ci": [
+        0.05881386217754593,
+        0.1565768213827185
+      ]
+    },
+    "candidate_only": {
+      "saved_pct": 0.6131309488948639,
+      "early": 10,
+      "calls": 290,
+      "gap_points": 0.10946894252356164,
+      "gap_ci": [
+        0.04918292603775755,
+        0.15913365712885796
+      ]
+    },
+    "first_three": {
+      "saved_pct": 0.6612908300198206,
+      "early": 12,
+      "calls": 141,
+      "gap_points": 0.0613090613986049,
+      "gap_ci": [
+        0.04512578650308603,
+        0.08105217540730335
+      ]
+    },
+    "guarded": {
+      "saved_pct": 0.7225998914184255,
+      "early": 12,
+      "calls": 46,
+      "gap_points": 0.0,
+      "gap_ci": [
+        0.0,
+        0.0
+      ]
+    },
+    "oracle": {
+      "saved_pct": 1.5992387996008457,
+      "early": 20,
+      "calls": 20,
+      "gap_points": -0.8766389081824203,
+      "gap_ci": [
+        -2.6310379607634435,
+        -0.05062773985193251
+      ]
+    },
+    "qwq_clock": {
+      "saved_pct": 0.4475964831186306,
+      "early": 3,
+      "calls": 443,
+      "gap_points": 0.27500340829979486,
+      "gap_ci": [
+        0.25184624724881527,
+        0.30454150254339046
+      ]
+    },
+    "source_hybrid": {
+      "saved_pct": 0.5043073649123402,
+      "early": 9,
+      "calls": 360,
+      "gap_points": 0.21829252650608533,
+      "gap_ci": [
+        0.19221648000493902,
+        0.25385406857448134
+      ]
+    },
+    "target_clock": {
+      "saved_pct": 0.4510652852767096,
+      "early": 5,
+      "calls": 479,
+      "gap_points": 0.2715346061417159,
+      "gap_ci": [
+        0.23715506657378183,
+        0.30616750068354864
+      ]
+    }
+  }
+}
