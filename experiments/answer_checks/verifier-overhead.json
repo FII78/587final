@@ -1,0 +1,12 @@
+{
+  "requests": 512,
+  "calls": 721,
+  "median_ms": 0.751242,
+  "p95_ms": 3.18122795,
+  "median_batch": 1.0,
+  "p95_batch": 6.0,
+  "max_batch": 48,
+  "cpu": "AMD Ryzen 9 9900X 12-Core Processor",
+  "python": "3.12.3",
+  "os": "Linux"
+}
