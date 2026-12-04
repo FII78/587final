@@ -1,0 +1,113 @@
+{
+  "qwen3_32b": {
+    "n": 2048,
+    "grades": {
+      "accepted": 2048
+    },
+    "second_blocks": 712,
+    "policies": {
+      "guarded": {
+        "early": 1775,
+        "early_rejected": 0,
+        "early_unparsed": 0,
+        "accepted_or_verified": 2048
+      },
+      "candidate_only": {
+        "early": 1719,
+        "early_rejected": 0,
+        "early_unparsed": 0,
+        "accepted_or_verified": 2048
+      },
+      "target_clock": {
+        "early": 990,
+        "early_rejected": 0,
+        "early_unparsed": 0,
+        "accepted_or_verified": 2048
+      },
+      "oracle": {
+        "early": 2046,
+        "early_rejected": 0,
+        "early_unparsed": 0,
+        "accepted_or_verified": 2048
+      }
+    }
+  },
+  "qwq": {
+    "n": 2048,
+    "grades": {
+      "accepted": 2048
+    },
+    "second_blocks": 0,
+    "policies": {
+      "guarded": {
+        "early": 1694,
+        "early_rejected": 0,
+        "early_unparsed": 0,
+        "accepted_or_verified": 2048
+      },
+      "candidate_only": {
+        "early": 1446,
+        "early_rejected": 0,
+        "early_unparsed": 0,
+        "accepted_or_verified": 2048
+      },
+      "target_clock": {
+        "early": 1098,
+        "early_rejected": 0,
+        "early_unparsed": 0,
+        "accepted_or_verified": 2048
+      },
+      "oracle": {
+        "early": 2033,
+        "early_rejected": 0,
+        "early_unparsed": 0,
+        "accepted_or_verified": 2048
+      }
+    }
+  },
+  "pooled": {
+    "n": 4096,
+    "grades": {
+      "accepted": 4096
+    },
+    "second_blocks": 712,
+    "policies": {
+      "guarded": {
+        "early": 3469,
+        "early_rejected": 0,
+        "early_unparsed": 0,
+        "accepted_or_verified": 4096
+      },
+      "candidate_only": {
+        "early": 3165,
+        "early_rejected": 0,
+        "early_unparsed": 0,
+        "accepted_or_verified": 4096
+      },
+      "target_clock": {
+        "early": 2088,
+        "early_rejected": 0,
+        "early_unparsed": 0,
+        "accepted_or_verified": 4096
+      },
+      "oracle": {
+        "early": 4079,
+        "early_rejected": 0,
+        "early_unparsed": 0,
+        "accepted_or_verified": 4096
+      }
+    }
+  },
+  "single_block_pairs": {
+    "puzzles": 1336,
+    "net_pct_at_16": {
+      "blind_guarded": 28.82785699552285,
+      "candidate_only": 29.85125339524489,
+      "first_three": 23.73434994313723,
+      "guarded": 29.009248238767128,
+      "oracle": 32.92925274239662,
+      "source_hybrid": 20.30720805455444,
+      "target_clock": 22.101183471056725
+    }
+  }
+}
