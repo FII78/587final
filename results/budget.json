@@ -1,0 +1,2015 @@
+{
+  "summary": {
+    "16": {
+      "direct": [
+        0.09095197999430218,
+        0.12222405115380963,
+        0.1318759140261467
+      ],
+      "regular": [
+        0.07342327456132021,
+        0.10093549850695874,
+        0.1268031612379053
+      ],
+      "current_status": [
+        0.06939351925126355,
+        0.11228830996169795,
+        0.1256207991727602
+      ]
+    },
+    "32": {
+      "direct": [
+        0.10648918995916559,
+        0.12570478933873572,
+        0.1360295442794889
+      ],
+      "regular": [
+        0.06754957635613519,
+        0.098685912654448,
+        0.12928635792894602
+      ],
+      "current_status": [
+        0.09285961191478585,
+        0.11757124919544595,
+        0.13440237198358185
+      ]
+    },
+    "64": {
+      "direct": [
+        0.10551359564432908,
+        0.12870669916537408,
+        0.13694182942399205
+      ],
+      "regular": [
+        0.07547867008536187,
+        0.11468076350859421,
+        0.13601426566638178
+      ],
+      "current_status": [
+        0.10229212961497473,
+        0.12347799478754498,
+        0.13803678262796365
+      ]
+    },
+    "128": {
+      "direct": [
+        0.12018444071623775,
+        0.1300596161353972,
+        0.1372045202747618
+      ],
+      "regular": [
+        0.09095197999430218,
+        0.12728519726082324,
+        0.13601426566638178
+      ],
+      "current_status": [
+        0.1174700811412533,
+        0.1312933008346259,
+        0.13726715414727825
+      ]
+    },
+    "256": {
+      "direct": [
+        0.12220712650227386,
+        0.13162630707057918,
+        0.13745940299452375
+      ],
+      "regular": [
+        0.1087527460352632,
+        0.12674960167980331,
+        0.13601426566638178
+      ],
+      "current_status": [
+        0.12302111360830616,
+        0.134076160931911,
+        0.1383908075084676
+      ]
+    },
+    "512": {
+      "direct": [
+        0.12172846696844038,
+        0.13183987000517025,
+        0.13812414928302363
+      ],
+      "regular": [
+        0.11231300053812794,
+        0.12674960167980331,
+        0.13601426566638178
+      ],
+      "current_status": [
+        0.12298806622139216,
+        0.13404155191879544,
+        0.1395489854705454
+      ]
+    },
+    "800": {
+      "direct": [
+        0.12123275616473046,
+        0.13394869846897323,
+        0.1383689869477594
+      ],
+      "regular": [
+        0.11732290842328512,
+        0.12674960167980331,
+        0.13601426566638178
+      ],
+      "current_status": [
+        0.1321488609625104,
+        0.13769005940510481,
+        0.1395405442478343
+      ]
+    }
+  },
+  "records": [
+    {
+      "trial": 0,
+      "training_size": 16,
+      "net": {
+        "direct": 0.12269063973916622,
+        "regular": 0.10402836250830932,
+        "current_status": 0.12557669378409464
+      }
+    },
+    {
+      "trial": 0,
+      "training_size": 32,
+      "net": {
+        "direct": 0.12269063973916622,
+        "regular": 0.10402836250830932,
+        "current_status": 0.12692264674538106
+      }
+    },
+    {
+      "trial": 0,
+      "training_size": 64,
+      "net": {
+        "direct": 0.12269063973916622,
+        "regular": 0.10402836250830932,
+        "current_status": 0.12692264674538106
+      }
+    },
+    {
+      "trial": 0,
+      "training_size": 128,
+      "net": {
+        "direct": 0.12302111360830616,
+        "regular": 0.10402836250830932,
+        "current_status": 0.12805208234412754
+      }
+    },
+    {
+      "trial": 0,
+      "training_size": 256,
+      "net": {
+        "direct": 0.11785550737024258,
+        "regular": 0.11973958827936226,
+        "current_status": 0.13836599031369695
+      }
+    },
+    {
+      "trial": 0,
+      "training_size": 512,
+      "net": {
+        "direct": 0.13643337237398837,
+        "regular": 0.11973958827936226,
+        "current_status": 0.12678336657064776
+      }
+    },
+    {
+      "trial": 0,
+      "training_size": 800,
+      "net": {
+        "direct": 0.12013126101315776,
+        "regular": 0.11973958827936226,
+        "current_status": 0.13953974233167674
+      }
+    },
+    {
+      "trial": 1,
+      "training_size": 16,
+      "net": {
+        "direct": 0.1318261530182647,
+        "regular": 0.07506315089740749,
+        "current_status": 0.10212444472581854
+      }
+    },
+    {
+      "trial": 1,
+      "training_size": 32,
+      "net": {
+        "direct": 0.114051470355481,
+        "regular": 0.05866438753653467,
+        "current_status": 0.11644751142202948
+      }
+    },
+    {
+      "trial": 1,
+      "training_size": 64,
+      "net": {
+        "direct": 0.13146064807487365,
+        "regular": 0.12728519726082324,
+        "current_status": 0.11644751142202948
+      }
+    },
+    {
+      "trial": 1,
+      "training_size": 128,
+      "net": {
+        "direct": 0.13388116868728436,
+        "regular": 0.11787956485496924,
+        "current_status": 0.13719392654025936
+      }
+    },
+    {
+      "trial": 1,
+      "training_size": 256,
+      "net": {
+        "direct": 0.13140071539362477,
+        "regular": 0.11787956485496924,
+        "current_status": 0.13659291148322836
+      }
+    },
+    {
+      "trial": 1,
+      "training_size": 512,
+      "net": {
+        "direct": 0.13210640161227355,
+        "regular": 0.11231300053812794,
+        "current_status": 0.1341956042332732
+      }
+    },
+    {
+      "trial": 1,
+      "training_size": 800,
+      "net": {
+        "direct": 0.13493547740390197,
+        "regular": 0.12869403733130744,
+        "current_status": 0.13659291148322836
+      }
+    },
+    {
+      "trial": 2,
+      "training_size": 16,
+      "net": {
+        "direct": 0.13371445453873992,
+        "regular": 0.08711468456205881,
+        "current_status": 0.11226066495731907
+      }
+    },
+    {
+      "trial": 2,
+      "training_size": 32,
+      "net": {
+        "direct": 0.12766547434395872,
+        "regular": 0.09137834615344033,
+        "current_status": 0.07653572219936058
+      }
+    },
+    {
+      "trial": 2,
+      "training_size": 64,
+      "net": {
+        "direct": 0.12954997731421397,
+        "regular": 0.09137834615344033,
+        "current_status": 0.12845810515653192
+      }
+    },
+    {
+      "trial": 2,
+      "training_size": 128,
+      "net": {
+        "direct": 0.11974001034049782,
+        "regular": 0.11973958827936226,
+        "current_status": 0.13720278982410603
+      }
+    },
+    {
+      "trial": 2,
+      "training_size": 256,
+      "net": {
+        "direct": 0.13389847319384213,
+        "regular": 0.10925052493853735,
+        "current_status": 0.09543688603294187
+      }
+    },
+    {
+      "trial": 2,
+      "training_size": 512,
+      "net": {
+        "direct": 0.13719392654025936,
+        "regular": 0.12728519726082324,
+        "current_status": 0.1369677017716016
+      }
+    },
+    {
+      "trial": 2,
+      "training_size": 800,
+      "net": {
+        "direct": 0.13719392654025936,
+        "regular": 0.12728519726082324,
+        "current_status": 0.13836599031369695
+      }
+    },
+    {
+      "trial": 3,
+      "training_size": 16,
+      "net": {
+        "direct": 0.05866438753653467,
+        "regular": 0.05866438753653467,
+        "current_status": 0.03987253753706224
+      }
+    },
+    {
+      "trial": 3,
+      "training_size": 32,
+      "net": {
+        "direct": 0.09650681101157503,
+        "regular": 0.05866438753653467,
+        "current_status": 0.11754487037447374
+      }
+    },
+    {
+      "trial": 3,
+      "training_size": 64,
+      "net": {
+        "direct": 0.10559631962689796,
+        "regular": 0.05866438753653467,
+        "current_status": 0.11767950787671594
+      }
+    },
+    {
+      "trial": 3,
+      "training_size": 128,
+      "net": {
+        "direct": 0.12269063973916622,
+        "regular": 0.11973958827936226,
+        "current_status": 0.13784643305582814
+      }
+    },
+    {
+      "trial": 3,
+      "training_size": 256,
+      "net": {
+        "direct": 0.12269063973916622,
+        "regular": 0.11973958827936226,
+        "current_status": 0.13784643305582814
+      }
+    },
+    {
+      "trial": 3,
+      "training_size": 512,
+      "net": {
+        "direct": 0.12068500522300656,
+        "regular": 0.11973958827936226,
+        "current_status": 0.12302111360830616
+      }
+    },
+    {
+      "trial": 3,
+      "training_size": 800,
+      "net": {
+        "direct": 0.12068500522300656,
+        "regular": 0.11973958827936226,
+        "current_status": 0.13973051396494782
+      }
+    },
+    {
+      "trial": 4,
+      "training_size": 16,
+      "net": {
+        "direct": 0.11491247507201419,
+        "regular": 0.10427273590579596,
+        "current_status": 0.12931151277262512
+      }
+    },
+    {
+      "trial": 4,
+      "training_size": 32,
+      "net": {
+        "direct": 0.11491247507201419,
+        "regular": 0.10427273590579596,
+        "current_status": 0.13388496723750434
+      }
+    },
+    {
+      "trial": 4,
+      "training_size": 64,
+      "net": {
+        "direct": 0.11624027940447174,
+        "regular": 0.10427273590579596,
+        "current_status": 0.10301203929389172
+      }
+    },
+    {
+      "trial": 4,
+      "training_size": 128,
+      "net": {
+        "direct": 0.13836599031369695,
+        "regular": 0.10427273590579596,
+        "current_status": 0.13720278982410603
+      }
+    },
+    {
+      "trial": 4,
+      "training_size": 256,
+      "net": {
+        "direct": 0.13124286452892703,
+        "regular": 0.12674960167980331,
+        "current_status": 0.13719392654025936
+      }
+    },
+    {
+      "trial": 4,
+      "training_size": 512,
+      "net": {
+        "direct": 0.1298445759868317,
+        "regular": 0.12674960167980331,
+        "current_status": 0.1324301225032446
+      }
+    },
+    {
+      "trial": 4,
+      "training_size": 800,
+      "net": {
+        "direct": 0.1383959566543214,
+        "regular": 0.12674960167980331,
+        "current_status": 0.13493547740390197
+      }
+    },
+    {
+      "trial": 5,
+      "training_size": 16,
+      "net": {
+        "direct": 0.12060312536270879,
+        "regular": 0.10093549850695874,
+        "current_status": 0.12325198104945502
+      }
+    },
+    {
+      "trial": 5,
+      "training_size": 32,
+      "net": {
+        "direct": 0.1343036518839754,
+        "regular": 0.08711468456205881,
+        "current_status": 0.12837495911282748
+      }
+    },
+    {
+      "trial": 5,
+      "training_size": 64,
+      "net": {
+        "direct": 0.11484958796281641,
+        "regular": 0.13892226689035908,
+        "current_status": 0.13619195340445064
+      }
+    },
+    {
+      "trial": 5,
+      "training_size": 128,
+      "net": {
+        "direct": 0.11484958796281641,
+        "regular": 0.128595697086723,
+        "current_status": 0.131337828284427
+      }
+    },
+    {
+      "trial": 5,
+      "training_size": 256,
+      "net": {
+        "direct": 0.11484958796281641,
+        "regular": 0.128595697086723,
+        "current_status": 0.13836599031369695
+      }
+    },
+    {
+      "trial": 5,
+      "training_size": 512,
+      "net": {
+        "direct": 0.1266301583784411,
+        "regular": 0.128595697086723,
+        "current_status": 0.13797262933535923
+      }
+    },
+    {
+      "trial": 5,
+      "training_size": 800,
+      "net": {
+        "direct": 0.13836599031369695,
+        "regular": 0.13892226689035908,
+        "current_status": 0.1377244573876526
+      }
+    },
+    {
+      "trial": 6,
+      "training_size": 16,
+      "net": {
+        "direct": 0.13185189874753359,
+        "regular": 0.128595697086723,
+        "current_status": 0.11428191573549429
+      }
+    },
+    {
+      "trial": 6,
+      "training_size": 32,
+      "net": {
+        "direct": 0.12173973600075971,
+        "regular": 0.128595697086723,
+        "current_status": 0.13861416226140355
+      }
+    },
+    {
+      "trial": 6,
+      "training_size": 64,
+      "net": {
+        "direct": 0.1363261688455573,
+        "regular": 0.09137834615344033,
+        "current_status": 0.13861416226140355
+      }
+    },
+    {
+      "trial": 6,
+      "training_size": 128,
+      "net": {
+        "direct": 0.128595697086723,
+        "regular": 0.128595697086723,
+        "current_status": 0.1385664693530858
+      }
+    },
+    {
+      "trial": 6,
+      "training_size": 256,
+      "net": {
+        "direct": 0.128595697086723,
+        "regular": 0.128595697086723,
+        "current_status": 0.13953974233167674
+      }
+    },
+    {
+      "trial": 6,
+      "training_size": 512,
+      "net": {
+        "direct": 0.13712217614721492,
+        "regular": 0.11973958827936226,
+        "current_status": 0.1196112816941534
+      }
+    },
+    {
+      "trial": 6,
+      "training_size": 800,
+      "net": {
+        "direct": 0.13863442119591024,
+        "regular": 0.11973958827936226,
+        "current_status": 0.13836472413029027
+      }
+    },
+    {
+      "trial": 7,
+      "training_size": 16,
+      "net": {
+        "direct": 0.1298226288077828,
+        "regular": 0.10427273590579596,
+        "current_status": 0.11231595496607684
+      }
+    },
+    {
+      "trial": 7,
+      "training_size": 32,
+      "net": {
+        "direct": 0.1265736021862767,
+        "regular": 0.13892226689035908,
+        "current_status": 0.11958131535352896
+      }
+    },
+    {
+      "trial": 7,
+      "training_size": 64,
+      "net": {
+        "direct": 0.12845810515653192,
+        "regular": 0.00196131809692634,
+        "current_status": 0.12366053622867272
+      }
+    },
+    {
+      "trial": 7,
+      "training_size": 128,
+      "net": {
+        "direct": 0.12961075411773396,
+        "regular": 0.13892226689035908,
+        "current_status": 0.12239393076087071
+      }
+    },
+    {
+      "trial": 7,
+      "training_size": 256,
+      "net": {
+        "direct": 0.12497652284933472,
+        "regular": 0.12728519726082324,
+        "current_status": 0.13691916474101273
+      }
+    },
+    {
+      "trial": 7,
+      "training_size": 512,
+      "net": {
+        "direct": 0.12184440716237747,
+        "regular": 0.11973958827936226,
+        "current_status": 0.13836599031369695
+      }
+    },
+    {
+      "trial": 7,
+      "training_size": 800,
+      "net": {
+        "direct": 0.12571301953087904,
+        "regular": 0.12382851656062381,
+        "current_status": 0.13784643305582814
+      }
+    },
+    {
+      "trial": 8,
+      "training_size": 16,
+      "net": {
+        "direct": 0.12260369514524179,
+        "regular": 0.08073523049813766,
+        "current_status": 0.11939518639274899
+      }
+    },
+    {
+      "trial": 8,
+      "training_size": 32,
+      "net": {
+        "direct": 0.12260369514524179,
+        "regular": 0.10402836250830932,
+        "current_status": 0.10373334177455605
+      }
+    },
+    {
+      "trial": 8,
+      "training_size": 64,
+      "net": {
+        "direct": 0.12260369514524179,
+        "regular": 0.13892226689035908,
+        "current_status": 0.11339178880060777
+      }
+    },
+    {
+      "trial": 8,
+      "training_size": 128,
+      "net": {
+        "direct": 0.1301763160393783,
+        "regular": 0.10093549850695874,
+        "current_status": 0.11754487037447374
+      }
+    },
+    {
+      "trial": 8,
+      "training_size": 256,
+      "net": {
+        "direct": 0.12829223513025861,
+        "regular": 0.12674960167980331,
+        "current_status": 0.12635835100714338
+      }
+    },
+    {
+      "trial": 8,
+      "training_size": 512,
+      "net": {
+        "direct": 0.12635835100714338,
+        "regular": 0.12674960167980331,
+        "current_status": 0.1395600012661834
+      }
+    },
+    {
+      "trial": 8,
+      "training_size": 800,
+      "net": {
+        "direct": 0.12727042512107878,
+        "regular": 0.12674960167980331,
+        "current_status": 0.13795912337902144
+      }
+    },
+    {
+      "trial": 9,
+      "training_size": 16,
+      "net": {
+        "direct": 0.08711468456205881,
+        "regular": 0.08711468456205881,
+        "current_status": 0.1260177476707501
+      }
+    },
+    {
+      "trial": 9,
+      "training_size": 32,
+      "net": {
+        "direct": 0.12921148428349846,
+        "regular": 0.07734692370189822,
+        "current_status": 0.11759762801641818
+      }
+    },
+    {
+      "trial": 9,
+      "training_size": 64,
+      "net": {
+        "direct": 0.1220896246821352,
+        "regular": 0.11973958827936226,
+        "current_status": 0.10709927933061104
+      }
+    },
+    {
+      "trial": 9,
+      "training_size": 128,
+      "net": {
+        "direct": 0.12068500522300656,
+        "regular": 0.11973958827936226,
+        "current_status": 0.1312487733848248
+      }
+    },
+    {
+      "trial": 9,
+      "training_size": 256,
+      "net": {
+        "direct": 0.13784643305582814,
+        "regular": 0.11973958827936226,
+        "current_status": 0.1344391335084887
+      }
+    },
+    {
+      "trial": 9,
+      "training_size": 512,
+      "net": {
+        "direct": 0.12068500522300656,
+        "regular": 0.11973958827936226,
+        "current_status": 0.13313285429394447
+      }
+    },
+    {
+      "trial": 9,
+      "training_size": 800,
+      "net": {
+        "direct": 0.12302111360830616,
+        "regular": 0.11973958827936226,
+        "current_status": 0.13222753315817795
+      }
+    },
+    {
+      "trial": 10,
+      "training_size": 16,
+      "net": {
+        "direct": 0.13530140440842855,
+        "regular": 0.08073523049813766,
+        "current_status": 0.12547033437793464
+      }
+    },
+    {
+      "trial": 10,
+      "training_size": 32,
+      "net": {
+        "direct": 0.12483597649119475,
+        "regular": 0.07734692370189822,
+        "current_status": 0.06663332383695779
+      }
+    },
+    {
+      "trial": 10,
+      "training_size": 64,
+      "net": {
+        "direct": 0.12589155139121902,
+        "regular": 0.13601426566638178,
+        "current_status": 0.12903548478997182
+      }
+    },
+    {
+      "trial": 10,
+      "training_size": 128,
+      "net": {
+        "direct": 0.11053401285176158,
+        "regular": 0.10962193873782618,
+        "current_status": 0.1288953604929674
+      }
+    },
+    {
+      "trial": 10,
+      "training_size": 256,
+      "net": {
+        "direct": 0.12540280459624575,
+        "regular": 0.13461724330769312,
+        "current_status": 0.12552055965306574
+      }
+    },
+    {
+      "trial": 10,
+      "training_size": 512,
+      "net": {
+        "direct": 0.12540280459624575,
+        "regular": 0.13461724330769312,
+        "current_status": 0.1395600012661834
+      }
+    },
+    {
+      "trial": 10,
+      "training_size": 800,
+      "net": {
+        "direct": 0.12540280459624575,
+        "regular": 0.13461724330769312,
+        "current_status": 0.1229012482458084
+      }
+    },
+    {
+      "trial": 11,
+      "training_size": 16,
+      "net": {
+        "direct": 0.11992824960695557,
+        "regular": 0.10093549850695874,
+        "current_status": 0.08117459614025091
+      }
+    },
+    {
+      "trial": 11,
+      "training_size": 32,
+      "net": {
+        "direct": 0.12895529317421628,
+        "regular": 0.08711468456205881,
+        "current_status": 0.09467337743872199
+      }
+    },
+    {
+      "trial": 11,
+      "training_size": 64,
+      "net": {
+        "direct": 0.12895529317421628,
+        "regular": 0.08711468456205881,
+        "current_status": 0.09123020269486035
+      }
+    },
+    {
+      "trial": 11,
+      "training_size": 128,
+      "net": {
+        "direct": 0.1359306975615418,
+        "regular": 0.08711468456205881,
+        "current_status": 0.12071877011385099
+      }
+    },
+    {
+      "trial": 11,
+      "training_size": 256,
+      "net": {
+        "direct": 0.13745940299452375,
+        "regular": 0.11231300053812794,
+        "current_status": 0.12656642714697225
+      }
+    },
+    {
+      "trial": 11,
+      "training_size": 512,
+      "net": {
+        "direct": 0.12869403733130744,
+        "regular": 0.12869403733130744,
+        "current_status": 0.1292709949036118
+      }
+    },
+    {
+      "trial": 11,
+      "training_size": 800,
+      "net": {
+        "direct": 0.1375349519377882,
+        "regular": 0.12869403733130744,
+        "current_status": 0.13730577274118155
+      }
+    },
+    {
+      "trial": 12,
+      "training_size": 16,
+      "net": {
+        "direct": 0.10587994470999124,
+        "regular": 0.1018222489527608,
+        "current_status": 0.11440262522026315
+      }
+    },
+    {
+      "trial": 12,
+      "training_size": 32,
+      "net": {
+        "direct": 0.11030989838878162,
+        "regular": 0.10962193873782618,
+        "current_status": 0.12134088822765977
+      }
+    },
+    {
+      "trial": 12,
+      "training_size": 64,
+      "net": {
+        "direct": 0.13144081120150253,
+        "regular": 0.10962193873782618,
+        "current_status": 0.1319067666951558
+      }
+    },
+    {
+      "trial": 12,
+      "training_size": 128,
+      "net": {
+        "direct": 0.13344391335084888,
+        "regular": 0.12728519726082324,
+        "current_status": 0.1309794983803404
+      }
+    },
+    {
+      "trial": 12,
+      "training_size": 256,
+      "net": {
+        "direct": 0.11060913973389046,
+        "regular": 0.09643632680193726,
+        "current_status": 0.1298521730872717
+      }
+    },
+    {
+      "trial": 12,
+      "training_size": 512,
+      "net": {
+        "direct": 0.12352125605393942,
+        "regular": 0.11231300053812794,
+        "current_status": 0.13189874753358025
+      }
+    },
+    {
+      "trial": 12,
+      "training_size": 800,
+      "net": {
+        "direct": 0.12999018707859833,
+        "regular": 0.09643632680193726,
+        "current_status": 0.13144081120150253
+      }
+    },
+    {
+      "trial": 13,
+      "training_size": 16,
+      "net": {
+        "direct": 0.09137834615344033,
+        "regular": 0.09137834615344033,
+        "current_status": 0.06239203148576071
+      }
+    },
+    {
+      "trial": 13,
+      "training_size": 32,
+      "net": {
+        "direct": 0.11921327804332457,
+        "regular": 0.09137834615344033,
+        "current_status": 0.10762432338324206
+      }
+    },
+    {
+      "trial": 13,
+      "training_size": 64,
+      "net": {
+        "direct": 0.09372162957804438,
+        "regular": 0.09137834615344033,
+        "current_status": 0.13931858229664568
+      }
+    },
+    {
+      "trial": 13,
+      "training_size": 128,
+      "net": {
+        "direct": 0.12531586000232134,
+        "regular": 0.09137834615344033,
+        "current_status": 0.1307604486509871
+      }
+    },
+    {
+      "trial": 13,
+      "training_size": 256,
+      "net": {
+        "direct": 0.13185232080866913,
+        "regular": 0.12674960167980331,
+        "current_status": 0.1395477614932523
+      }
+    },
+    {
+      "trial": 13,
+      "training_size": 512,
+      "net": {
+        "direct": 0.1373036624355038,
+        "regular": 0.08711468456205881,
+        "current_status": 0.13978918046279004
+      }
+    },
+    {
+      "trial": 13,
+      "training_size": 800,
+      "net": {
+        "direct": 0.13394785434670212,
+        "regular": 0.08711468456205881,
+        "current_status": 0.13765566142255706
+      }
+    },
+    {
+      "trial": 14,
+      "training_size": 16,
+      "net": {
+        "direct": 0.11964800101294673,
+        "regular": 0.10350880525044052,
+        "current_status": 0.10611039009000453
+      }
+    },
+    {
+      "trial": 14,
+      "training_size": 32,
+      "net": {
+        "direct": 0.12678336657064776,
+        "regular": 0.12869403733130744,
+        "current_status": 0.10611039009000453
+      }
+    },
+    {
+      "trial": 14,
+      "training_size": 64,
+      "net": {
+        "direct": 0.12678336657064776,
+        "regular": 0.12869403733130744,
+        "current_status": 0.11679697804226942
+      }
+    },
+    {
+      "trial": 14,
+      "training_size": 128,
+      "net": {
+        "direct": 0.13273316239857344,
+        "regular": 0.13461724330769312,
+        "current_status": 0.11679697804226942
+      }
+    },
+    {
+      "trial": 14,
+      "training_size": 256,
+      "net": {
+        "direct": 0.13471136294092198,
+        "regular": 0.13461724330769312,
+        "current_status": 0.11491247507201419
+      }
+    },
+    {
+      "trial": 14,
+      "training_size": 512,
+      "net": {
+        "direct": 0.12971415909594505,
+        "regular": 0.13461724330769312,
+        "current_status": 0.11491247507201419
+      }
+    },
+    {
+      "trial": 14,
+      "training_size": 800,
+      "net": {
+        "direct": 0.12971415909594505,
+        "regular": 0.13461724330769312,
+        "current_status": 0.13471136294092198
+      }
+    },
+    {
+      "trial": 15,
+      "training_size": 16,
+      "net": {
+        "direct": 0.12859907357580747,
+        "regular": 0.13601426566638178,
+        "current_status": 0.0941500216306332
+      }
+    },
+    {
+      "trial": 15,
+      "training_size": 32,
+      "net": {
+        "direct": 0.13178183659903137,
+        "regular": 0.06853681955831302,
+        "current_status": 0.13618351218173952
+      }
+    },
+    {
+      "trial": 15,
+      "training_size": 64,
+      "net": {
+        "direct": 0.13178183659903137,
+        "regular": 0.12382851656062381,
+        "current_status": 0.13618351218173952
+      }
+    },
+    {
+      "trial": 15,
+      "training_size": 128,
+      "net": {
+        "direct": 0.13836599031369695,
+        "regular": 0.12382851656062381,
+        "current_status": 0.13659291148322836
+      }
+    },
+    {
+      "trial": 15,
+      "training_size": 256,
+      "net": {
+        "direct": 0.13836599031369695,
+        "regular": 0.12382851656062381,
+        "current_status": 0.13792493642704146
+      }
+    },
+    {
+      "trial": 15,
+      "training_size": 512,
+      "net": {
+        "direct": 0.13812414928302363,
+        "regular": 0.12382851656062381,
+        "current_status": 0.13812414928302363
+      }
+    },
+    {
+      "trial": 15,
+      "training_size": 800,
+      "net": {
+        "direct": 0.13194981693098246,
+        "regular": 0.12674960167980331,
+        "current_status": 0.13786078313443703
+      }
+    },
+    {
+      "trial": 16,
+      "training_size": 16,
+      "net": {
+        "direct": 0.12611271142625008,
+        "regular": 0.09643632680193726,
+        "current_status": 0.11059225728846823
+      }
+    },
+    {
+      "trial": 16,
+      "training_size": 32,
+      "net": {
+        "direct": 0.11959693161554451,
+        "regular": 0.09643632680193726,
+        "current_status": 0.11231595496607684
+      }
+    },
+    {
+      "trial": 16,
+      "training_size": 64,
+      "net": {
+        "direct": 0.12611271142625008,
+        "regular": 0.13461724330769312,
+        "current_status": 0.12297257657771728
+      }
+    },
+    {
+      "trial": 16,
+      "training_size": 128,
+      "net": {
+        "direct": 0.13280322454707563,
+        "regular": 0.12728519726082324,
+        "current_status": 0.1343547212813776
+      }
+    },
+    {
+      "trial": 16,
+      "training_size": 256,
+      "net": {
+        "direct": 0.12973188566363839,
+        "regular": 0.11787956485496924,
+        "current_status": 0.13371318835533327
+      }
+    },
+    {
+      "trial": 16,
+      "training_size": 512,
+      "net": {
+        "direct": 0.13714581157080602,
+        "regular": 0.11787956485496924,
+        "current_status": 0.13255083198801346
+      }
+    },
+    {
+      "trial": 16,
+      "training_size": 800,
+      "net": {
+        "direct": 0.13714581157080602,
+        "regular": 0.11787956485496924,
+        "current_status": 0.13818830257562809
+      }
+    },
+    {
+      "trial": 17,
+      "training_size": 16,
+      "net": {
+        "direct": 0.12921148428349846,
+        "regular": 0.07734692370189822,
+        "current_status": 0.12236312029797516
+      }
+    },
+    {
+      "trial": 17,
+      "training_size": 32,
+      "net": {
+        "direct": 0.13861416226140355,
+        "regular": 0.12382851656062381,
+        "current_status": 0.10791259113882645
+      }
+    },
+    {
+      "trial": 17,
+      "training_size": 64,
+      "net": {
+        "direct": 0.13836599031369695,
+        "regular": 0.10427273590579596,
+        "current_status": 0.13324343431146002
+      }
+    },
+    {
+      "trial": 17,
+      "training_size": 128,
+      "net": {
+        "direct": 0.13185189874753359,
+        "regular": 0.128595697086723,
+        "current_status": 0.13307165542928892
+      }
+    },
+    {
+      "trial": 17,
+      "training_size": 256,
+      "net": {
+        "direct": 0.13185189874753359,
+        "regular": 0.128595697086723,
+        "current_status": 0.13307165542928892
+      }
+    },
+    {
+      "trial": 17,
+      "training_size": 512,
+      "net": {
+        "direct": 0.10874785012609077,
+        "regular": 0.09137834615344033,
+        "current_status": 0.13836599031369695
+      }
+    },
+    {
+      "trial": 17,
+      "training_size": 800,
+      "net": {
+        "direct": 0.13394954259124434,
+        "regular": 0.12382851656062381,
+        "current_status": 0.13836599031369695
+      }
+    },
+    {
+      "trial": 18,
+      "training_size": 16,
+      "net": {
+        "direct": 0.10587994470999124,
+        "regular": 0.1018222489527608,
+        "current_status": 0.11215050700093909
+      }
+    },
+    {
+      "trial": 18,
+      "training_size": 32,
+      "net": {
+        "direct": 0.13758939782427484,
+        "regular": 0.09643632680193726,
+        "current_status": 0.10377132727675603
+      }
+    },
+    {
+      "trial": 18,
+      "training_size": 64,
+      "net": {
+        "direct": 0.13230983507961128,
+        "regular": 0.13601426566638178,
+        "current_status": 0.13017547191710718
+      }
+    },
+    {
+      "trial": 18,
+      "training_size": 128,
+      "net": {
+        "direct": 0.13230983507961128,
+        "regular": 0.13601426566638178,
+        "current_status": 0.09543688603294187
+      }
+    },
+    {
+      "trial": 18,
+      "training_size": 256,
+      "net": {
+        "direct": 0.13187089149863357,
+        "regular": 0.13601426566638178,
+        "current_status": 0.1307604486509871
+      }
+    },
+    {
+      "trial": 18,
+      "training_size": 512,
+      "net": {
+        "direct": 0.13266310025007122,
+        "regular": 0.13601426566638178,
+        "current_status": 0.12269063973916622
+      }
+    },
+    {
+      "trial": 18,
+      "training_size": 800,
+      "net": {
+        "direct": 0.13523809523809524,
+        "regular": 0.13601426566638178,
+        "current_status": 0.1388251928291813
+      }
+    },
+    {
+      "trial": 19,
+      "training_size": 16,
+      "net": {
+        "direct": 0.1292709949036118,
+        "regular": 0.12674960167980331,
+        "current_status": 0.09297500342924672
+      }
+    },
+    {
+      "trial": 19,
+      "training_size": 32,
+      "net": {
+        "direct": 0.05790805398161924,
+        "regular": 0.0553891931246241,
+        "current_status": 0.0035250546041594123
+      }
+    },
+    {
+      "trial": 19,
+      "training_size": 64,
+      "net": {
+        "direct": 0.11969231743218005,
+        "regular": 0.0553891931246241,
+        "current_status": 0.0958129425047218
+      }
+    },
+    {
+      "trial": 19,
+      "training_size": 128,
+      "net": {
+        "direct": 0.12734555200320766,
+        "regular": 0.0553891931246241,
+        "current_status": 0.12071201713568211
+      }
+    },
+    {
+      "trial": 19,
+      "training_size": 256,
+      "net": {
+        "direct": 0.12302111360830616,
+        "regular": 0.11973958827936226,
+        "current_status": 0.12302111360830616
+      }
+    },
+    {
+      "trial": 19,
+      "training_size": 512,
+      "net": {
+        "direct": 0.13083979614447153,
+        "regular": 0.11973958827936226,
+        "current_status": 0.1331421396389267
+      }
+    },
+    {
+      "trial": 19,
+      "training_size": 800,
+      "net": {
+        "direct": 0.13028309750667383,
+        "regular": 0.128595697086723,
+        "current_status": 0.13948782881200342
+      }
+    },
+    {
+      "trial": 20,
+      "training_size": 16,
+      "net": {
+        "direct": 0.11785550737024258,
+        "regular": 0.05866438753653467,
+        "current_status": 0.11549871798930075
+      }
+    },
+    {
+      "trial": 20,
+      "training_size": 32,
+      "net": {
+        "direct": 0.13691916474101273,
+        "regular": 0.12728519726082324,
+        "current_status": 0.13420446751711987
+      }
+    },
+    {
+      "trial": 20,
+      "training_size": 64,
+      "net": {
+        "direct": 0.13691916474101273,
+        "regular": 0.12728519726082324,
+        "current_status": 0.1111350279087926
+      }
+    },
+    {
+      "trial": 20,
+      "training_size": 128,
+      "net": {
+        "direct": 0.1364806432211706,
+        "regular": 0.12728519726082324,
+        "current_status": 0.13273316239857344
+      }
+    },
+    {
+      "trial": 20,
+      "training_size": 256,
+      "net": {
+        "direct": 0.13314340582233336,
+        "regular": 0.10427273590579596,
+        "current_status": 0.12302111360830616
+      }
+    },
+    {
+      "trial": 20,
+      "training_size": 512,
+      "net": {
+        "direct": 0.1371935044791238,
+        "regular": 0.12728519726082324,
+        "current_status": 0.13093644814451375
+      }
+    },
+    {
+      "trial": 20,
+      "training_size": 800,
+      "net": {
+        "direct": 0.13689974992877718,
+        "regular": 0.12728519726082324,
+        "current_status": 0.13797262933535923
+      }
+    },
+    {
+      "trial": 21,
+      "training_size": 16,
+      "net": {
+        "direct": 0.12184440716237747,
+        "regular": 0.00196131809692634,
+        "current_status": 0.09155054709674697
+      }
+    },
+    {
+      "trial": 21,
+      "training_size": 32,
+      "net": {
+        "direct": 0.117276861553396,
+        "regular": 0.128595697086723,
+        "current_status": 0.12676606206409
+      }
+    },
+    {
+      "trial": 21,
+      "training_size": 64,
+      "net": {
+        "direct": 0.0970542243043905,
+        "regular": 0.07734692370189822,
+        "current_status": 0.12329545334641723
+      }
+    },
+    {
+      "trial": 21,
+      "training_size": 128,
+      "net": {
+        "direct": 0.12675973114705666,
+        "regular": 0.13601426566638178,
+        "current_status": 0.13712217614721492
+      }
+    },
+    {
+      "trial": 21,
+      "training_size": 256,
+      "net": {
+        "direct": 0.13278803034619566,
+        "regular": 0.13601426566638178,
+        "current_status": 0.13264495162124235
+      }
+    },
+    {
+      "trial": 21,
+      "training_size": 512,
+      "net": {
+        "direct": 0.13493547740390197,
+        "regular": 0.11787956485496924,
+        "current_status": 0.13388749960431767
+      }
+    },
+    {
+      "trial": 21,
+      "training_size": 800,
+      "net": {
+        "direct": 0.13493547740390197,
+        "regular": 0.11231300053812794,
+        "current_status": 0.1362168550114484
+      }
+    },
+    {
+      "trial": 22,
+      "training_size": 16,
+      "net": {
+        "direct": 0.12853449822206747,
+        "regular": 0.1018222489527608,
+        "current_status": 0.07017146233631942
+      }
+    },
+    {
+      "trial": 22,
+      "training_size": 32,
+      "net": {
+        "direct": 0.12853449822206747,
+        "regular": 0.13601426566638178,
+        "current_status": 0.11941628944952676
+      }
+    },
+    {
+      "trial": 22,
+      "training_size": 64,
+      "net": {
+        "direct": 0.13714581157080602,
+        "regular": 0.13601426566638178,
+        "current_status": 0.13144081120150253
+      }
+    },
+    {
+      "trial": 22,
+      "training_size": 128,
+      "net": {
+        "direct": 0.1373036624355038,
+        "regular": 0.08711468456205881,
+        "current_status": 0.13144081120150253
+      }
+    },
+    {
+      "trial": 22,
+      "training_size": 256,
+      "net": {
+        "direct": 0.13745940299452375,
+        "regular": 0.13601426566638178,
+        "current_status": 0.1295525096810273
+      }
+    },
+    {
+      "trial": 22,
+      "training_size": 512,
+      "net": {
+        "direct": 0.13157333839806695,
+        "regular": 0.13601426566638178,
+        "current_status": 0.13318518987475336
+      }
+    },
+    {
+      "trial": 22,
+      "training_size": 800,
+      "net": {
+        "direct": 0.13008304052842054,
+        "regular": 0.13601426566638178,
+        "current_status": 0.1345416943644287
+      }
+    },
+    {
+      "trial": 23,
+      "training_size": 16,
+      "net": {
+        "direct": 0.13209205153366466,
+        "regular": 0.1018222489527608,
+        "current_status": 0.1248980194781214
+      }
+    },
+    {
+      "trial": 23,
+      "training_size": 32,
+      "net": {
+        "direct": 0.1337119221719266,
+        "regular": 0.13461724330769312,
+        "current_status": 0.11968598651514673
+      }
+    },
+    {
+      "trial": 23,
+      "training_size": 64,
+      "net": {
+        "direct": 0.1337119221719266,
+        "regular": 0.13461724330769312,
+        "current_status": 0.09543688603294187
+      }
+    },
+    {
+      "trial": 23,
+      "training_size": 128,
+      "net": {
+        "direct": 0.12023382186909774,
+        "regular": 0.13461724330769312,
+        "current_status": 0.1266301583784411
+      }
+    },
+    {
+      "trial": 23,
+      "training_size": 256,
+      "net": {
+        "direct": 0.12807740601226086,
+        "regular": 0.12674960167980331,
+        "current_status": 0.13730577274118155
+      }
+    },
+    {
+      "trial": 23,
+      "training_size": 512,
+      "net": {
+        "direct": 0.12234454960801072,
+        "regular": 0.12674960167980331,
+        "current_status": 0.12678336657064776
+      }
+    },
+    {
+      "trial": 23,
+      "training_size": 800,
+      "net": {
+        "direct": 0.12234454960801072,
+        "regular": 0.12674960167980331,
+        "current_status": 0.13124286452892703
+      }
+    },
+    {
+      "trial": 24,
+      "training_size": 16,
+      "net": {
+        "direct": 0.12895529317421628,
+        "regular": 0.08711468456205881,
+        "current_status": 0.09220854040707796
+      }
+    },
+    {
+      "trial": 24,
+      "training_size": 32,
+      "net": {
+        "direct": 0.1359306975615418,
+        "regular": 0.08711468456205881,
+        "current_status": 0.11059225728846823
+      }
+    },
+    {
+      "trial": 24,
+      "training_size": 64,
+      "net": {
+        "direct": 0.1371935044791238,
+        "regular": 0.08073523049813766,
+        "current_status": 0.12183258945058191
+      }
+    },
+    {
+      "trial": 24,
+      "training_size": 128,
+      "net": {
+        "direct": 0.1371935044791238,
+        "regular": 0.13461724330769312,
+        "current_status": 0.13273316239857344
+      }
+    },
+    {
+      "trial": 24,
+      "training_size": 256,
+      "net": {
+        "direct": 0.1289700653139607,
+        "regular": 0.09643632680193726,
+        "current_status": 0.13818830257562809
+      }
+    },
+    {
+      "trial": 24,
+      "training_size": 512,
+      "net": {
+        "direct": 0.13892226689035908,
+        "regular": 0.13892226689035908,
+        "current_status": 0.1395477614932523
+      }
+    },
+    {
+      "trial": 24,
+      "training_size": 800,
+      "net": {
+        "direct": 0.12129361738047756,
+        "regular": 0.13892226689035908,
+        "current_status": 0.1395477614932523
+      }
+    },
+    {
+      "trial": 25,
+      "training_size": 16,
+      "net": {
+        "direct": 0.12661412005529002,
+        "regular": 0.10427273590579596,
+        "current_status": 0.11644751142202948
+      }
+    },
+    {
+      "trial": 25,
+      "training_size": 32,
+      "net": {
+        "direct": 0.10427273590579596,
+        "regular": 0.10427273590579596,
+        "current_status": 0.1278950756017009
+      }
+    },
+    {
+      "trial": 25,
+      "training_size": 64,
+      "net": {
+        "direct": 0.1298445759868317,
+        "regular": 0.12674960167980331,
+        "current_status": 0.1341956042332732
+      }
+    },
+    {
+      "trial": 25,
+      "training_size": 128,
+      "net": {
+        "direct": 0.13652664788494615,
+        "regular": 0.12728519726082324,
+        "current_status": 0.1278950756017009
+      }
+    },
+    {
+      "trial": 25,
+      "training_size": 256,
+      "net": {
+        "direct": 0.1355664588015574,
+        "regular": 0.12728519726082324,
+        "current_status": 0.13558882804174185
+      }
+    },
+    {
+      "trial": 25,
+      "training_size": 512,
+      "net": {
+        "direct": 0.13558882804174185,
+        "regular": 0.12728519726082324,
+        "current_status": 0.1371897059289038
+      }
+    },
+    {
+      "trial": 25,
+      "training_size": 800,
+      "net": {
+        "direct": 0.1341956042332732,
+        "regular": 0.12728519726082324,
+        "current_status": 0.13719392654025936
+      }
+    },
+    {
+      "trial": 26,
+      "training_size": 16,
+      "net": {
+        "direct": 0.11511084380572525,
+        "regular": 0.10093549850695874,
+        "current_status": 0.13054097686049823
+      }
+    },
+    {
+      "trial": 26,
+      "training_size": 32,
+      "net": {
+        "direct": 0.13194981693098246,
+        "regular": 0.10093549850695874,
+        "current_status": 0.12071201713568211
+      }
+    },
+    {
+      "trial": 26,
+      "training_size": 64,
+      "net": {
+        "direct": 0.13597121543055513,
+        "regular": 0.13601426566638178,
+        "current_status": 0.13953974233167674
+      }
+    },
+    {
+      "trial": 26,
+      "training_size": 128,
+      "net": {
+        "direct": 0.13170882002258028,
+        "regular": 0.13601426566638178,
+        "current_status": 0.13558249712470852
+      }
+    },
+    {
+      "trial": 26,
+      "training_size": 256,
+      "net": {
+        "direct": 0.13601426566638178,
+        "regular": 0.13601426566638178,
+        "current_status": 0.1347776265392042
+      }
+    },
+    {
+      "trial": 26,
+      "training_size": 512,
+      "net": {
+        "direct": 0.13818830257562809,
+        "regular": 0.12728519726082324,
+        "current_status": 0.1388251928291813
+      }
+    },
+    {
+      "trial": 26,
+      "training_size": 800,
+      "net": {
+        "direct": 0.13789792451436592,
+        "regular": 0.13601426566638178,
+        "current_status": 0.1334274529665622
+      }
+    },
+    {
+      "trial": 27,
+      "training_size": 16,
+      "net": {
+        "direct": 0.11785550737024258,
+        "regular": 0.10402836250830932,
+        "current_status": 0.10380973484009158
+      }
+    },
+    {
+      "trial": 27,
+      "training_size": 32,
+      "net": {
+        "direct": 0.13378704905405547,
+        "regular": 0.09137834615344033,
+        "current_status": 0.11380034397982548
+      }
+    },
+    {
+      "trial": 27,
+      "training_size": 64,
+      "net": {
+        "direct": 0.13273316239857344,
+        "regular": 0.13461724330769312,
+        "current_status": 0.11864391757146023
+      }
+    },
+    {
+      "trial": 27,
+      "training_size": 128,
+      "net": {
+        "direct": 0.12971415909594505,
+        "regular": 0.13461724330769312,
+        "current_status": 0.12148143458579976
+      }
+    },
+    {
+      "trial": 27,
+      "training_size": 256,
+      "net": {
+        "direct": 0.13461724330769312,
+        "regular": 0.13461724330769312,
+        "current_status": 0.13371318835533327
+      }
+    },
+    {
+      "trial": 27,
+      "training_size": 512,
+      "net": {
+        "direct": 0.1220896246821352,
+        "regular": 0.11973958827936226,
+        "current_status": 0.1344391335084887
+      }
+    },
+    {
+      "trial": 27,
+      "training_size": 800,
+      "net": {
+        "direct": 0.11973958827936226,
+        "regular": 0.11973958827936226,
+        "current_status": 0.13461724330769312
+      }
+    },
+    {
+      "trial": 28,
+      "training_size": 16,
+      "net": {
+        "direct": 0.12177603325841749,
+        "regular": 0.12728519726082324,
+        "current_status": 0.11391303430301879
+      }
+    },
+    {
+      "trial": 28,
+      "training_size": 32,
+      "net": {
+        "direct": 0.1097012862313106,
+        "regular": 0.11787956485496924,
+        "current_status": 0.13797262933535923
+      }
+    },
+    {
+      "trial": 28,
+      "training_size": 64,
+      "net": {
+        "direct": 0.12502379369651695,
+        "regular": 0.07734692370189822,
+        "current_status": 0.13797262933535923
+      }
+    },
+    {
+      "trial": 28,
+      "training_size": 128,
+      "net": {
+        "direct": 0.12994291623141613,
+        "regular": 0.12728519726082324,
+        "current_status": 0.13861416226140355
+      }
+    },
+    {
+      "trial": 28,
+      "training_size": 256,
+      "net": {
+        "direct": 0.12633133909446784,
+        "regular": 0.12674960167980331,
+        "current_status": 0.13861416226140355
+      }
+    },
+    {
+      "trial": 28,
+      "training_size": 512,
+      "net": {
+        "direct": 0.13812414928302363,
+        "regular": 0.13892226689035908,
+        "current_status": 0.13861416226140355
+      }
+    },
+    {
+      "trial": 28,
+      "training_size": 800,
+      "net": {
+        "direct": 0.13948782881200342,
+        "regular": 0.12382851656062381,
+        "current_status": 0.13745940299452375
+      }
+    },
+    {
+      "trial": 29,
+      "training_size": 16,
+      "net": {
+        "direct": 0.07734692370189822,
+        "regular": 0.07734692370189822,
+        "current_status": 0.05638778977134838
+      }
+    },
+    {
+      "trial": 29,
+      "training_size": 32,
+      "net": {
+        "direct": 0.10673546263176222,
+        "regular": 0.07734692370189822,
+        "current_status": 0.10750656832642208
+      }
+    },
+    {
+      "trial": 29,
+      "training_size": 64,
+      "net": {
+        "direct": 0.10476907980120921,
+        "regular": 0.07734692370189822,
+        "current_status": 0.10750656832642208
+      }
+    },
+    {
+      "trial": 29,
+      "training_size": 128,
+      "net": {
+        "direct": 0.12192628702267523,
+        "regular": 0.11973958827936226,
+        "current_status": 0.1106467031749549
+      }
+    },
+    {
+      "trial": 29,
+      "training_size": 256,
+      "net": {
+        "direct": 0.13560950903738406,
+        "regular": 0.128595697086723,
+        "current_status": 0.12340012450803499
+      }
+    },
+    {
+      "trial": 29,
+      "training_size": 512,
+      "net": {
+        "direct": 0.13792493642704146,
+        "regular": 0.12728519726082324,
+        "current_status": 0.13518322729047302
+      }
+    },
+    {
+      "trial": 29,
+      "training_size": 800,
+      "net": {
+        "direct": 0.13795912337902144,
+        "regular": 0.12728519726082324,
+        "current_status": 0.1395600012661834
+      }
+    }
+  ]
+}
