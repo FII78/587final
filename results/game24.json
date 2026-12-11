@@ -1,0 +1,1305 @@
+{
+  "upstream": "2bc515f0c13a7a81b3f72a93958280c60231573c",
+  "cap": 2048,
+  "k": 2,
+  "mode": "synchronous trigger, greedy Qwen3-1.7B, 4 per native batch",
+  "schedules": {
+    "learned": [
+      512,
+      1408,
+      1792
+    ],
+    "regular": [
+      896,
+      1792
+    ],
+    "current_status": [
+      512,
+      896,
+      1664
+    ]
+  },
+  "raw_generated_tokens_exclude_injected_delimiter": true,
+  "rows": [
+    {
+      "numbers": [
+        1,
+        4,
+        6,
+        13
+      ],
+      "methods": {
+        "native": {
+          "tokens": 2048,
+          "exact": false,
+          "witness": null,
+          "trigger": null
+        },
+        "learned": {
+          "tokens": 512,
+          "exact": true,
+          "witness": "13 + 1 + 4 + 6",
+          "trigger": 512
+        },
+        "regular": {
+          "tokens": 896,
+          "exact": true,
+          "witness": "13 + 1 + 4 + 6",
+          "trigger": 896
+        },
+        "current_status": {
+          "tokens": 512,
+          "exact": true,
+          "witness": "13 + 1 + 4 + 6",
+          "trigger": 512
+        },
+        "k_stable": {
+          "tokens": 2048,
+          "exact": false,
+          "witness": null,
+          "trigger": 1797
+        }
+      }
+    },
+    {
+      "numbers": [
+        3,
+        4,
+        9,
+        9
+      ],
+      "methods": {
+        "native": {
+          "tokens": 2048,
+          "exact": false,
+          "witness": null,
+          "trigger": null
+        },
+        "learned": {
+          "tokens": 1408,
+          "exact": true,
+          "witness": "9 * 4 - 9 - 3",
+          "trigger": 1408
+        },
+        "regular": {
+          "tokens": 896,
+          "exact": true,
+          "witness": "9 * 4 - 9 - 3",
+          "trigger": 896
+        },
+        "current_status": {
+          "tokens": 896,
+          "exact": true,
+          "witness": "9 * 4 - 9 - 3",
+          "trigger": 896
+        },
+        "k_stable": {
+          "tokens": 1798,
+          "exact": true,
+          "witness": "9 * 4 - 9 - 3",
+          "trigger": 1501
+        }
+      }
+    },
+    {
+      "numbers": [
+        1,
+        2,
+        4,
+        13
+      ],
+      "methods": {
+        "native": {
+          "tokens": 2048,
+          "exact": false,
+          "witness": null,
+          "trigger": null
+        },
+        "learned": {
+          "tokens": 2048,
+          "exact": false,
+          "witness": null,
+          "trigger": null
+        },
+        "regular": {
+          "tokens": 2048,
+          "exact": false,
+          "witness": null,
+          "trigger": null
+        },
+        "current_status": {
+          "tokens": 2048,
+          "exact": false,
+          "witness": null,
+          "trigger": null
+        },
+        "k_stable": {
+          "tokens": 2048,
+          "exact": false,
+          "witness": null,
+          "trigger": null
+        }
+      }
+    },
+    {
+      "numbers": [
+        6,
+        10,
+        11,
+        12
+      ],
+      "methods": {
+        "native": {
+          "tokens": 2048,
+          "exact": false,
+          "witness": null,
+          "trigger": null
+        },
+        "learned": {
+          "tokens": 1408,
+          "exact": true,
+          "witness": "12 * (10 / (11 - 6))",
+          "trigger": 1408
+        },
+        "regular": {
+          "tokens": 1792,
+          "exact": true,
+          "witness": "12 * (10 / (11 - 6))",
+          "trigger": 1792
+        },
+        "current_status": {
+          "tokens": 1664,
+          "exact": true,
+          "witness": "12 * (10 / (11 - 6))",
+          "trigger": 1664
+        },
+        "k_stable": {
+          "tokens": 1443,
+          "exact": true,
+          "witness": "12 * ( ((10)/(11 - 6)) )",
+          "trigger": 1113
+        }
+      }
+    },
+    {
+      "numbers": [
+        5,
+        7,
+        10,
+        12
+      ],
+      "methods": {
+        "native": {
+          "tokens": 2048,
+          "exact": false,
+          "witness": null,
+          "trigger": null
+        },
+        "learned": {
+          "tokens": 1408,
+          "exact": true,
+          "witness": "(10 + 7) + (12 - 5)",
+          "trigger": 1408
+        },
+        "regular": {
+          "tokens": 896,
+          "exact": true,
+          "witness": "(10 + 7) + (12 - 5)",
+          "trigger": 896
+        },
+        "current_status": {
+          "tokens": 896,
+          "exact": true,
+          "witness": "(10 + 7) + (12 - 5)",
+          "trigger": 896
+        },
+        "k_stable": {
+          "tokens": 2048,
+          "exact": false,
+          "witness": null,
+          "trigger": 1955
+        }
+      }
+    },
+    {
+      "numbers": [
+        2,
+        3,
+        6,
+        11
+      ],
+      "methods": {
+        "native": {
+          "tokens": 2048,
+          "exact": false,
+          "witness": null,
+          "trigger": null
+        },
+        "learned": {
+          "tokens": 2048,
+          "exact": false,
+          "witness": null,
+          "trigger": null
+        },
+        "regular": {
+          "tokens": 2048,
+          "exact": false,
+          "witness": null,
+          "trigger": null
+        },
+        "current_status": {
+          "tokens": 2048,
+          "exact": false,
+          "witness": null,
+          "trigger": null
+        },
+        "k_stable": {
+          "tokens": 2048,
+          "exact": false,
+          "witness": null,
+          "trigger": null
+        }
+      }
+    },
+    {
+      "numbers": [
+        6,
+        6,
+        9,
+        12
+      ],
+      "methods": {
+        "native": {
+          "tokens": 2048,
+          "exact": false,
+          "witness": null,
+          "trigger": null
+        },
+        "learned": {
+          "tokens": 1408,
+          "exact": true,
+          "witness": "12 / (6 / 9) + 6",
+          "trigger": 1408
+        },
+        "regular": {
+          "tokens": 896,
+          "exact": true,
+          "witness": "12 / (6 / 9) + 6",
+          "trigger": 896
+        },
+        "current_status": {
+          "tokens": 896,
+          "exact": true,
+          "witness": "12 / (6 / 9) + 6",
+          "trigger": 896
+        },
+        "k_stable": {
+          "tokens": 2048,
+          "exact": false,
+          "witness": null,
+          "trigger": 2009
+        }
+      }
+    },
+    {
+      "numbers": [
+        2,
+        3,
+        4,
+        9
+      ],
+      "methods": {
+        "native": {
+          "tokens": 2048,
+          "exact": false,
+          "witness": null,
+          "trigger": null
+        },
+        "learned": {
+          "tokens": 1408,
+          "exact": true,
+          "witness": "(9 * 4) / (3 / 2)",
+          "trigger": 1408
+        },
+        "regular": {
+          "tokens": 1792,
+          "exact": true,
+          "witness": "(9 * 4) / (3 / 2)",
+          "trigger": 1792
+        },
+        "current_status": {
+          "tokens": 1664,
+          "exact": true,
+          "witness": "(9 * 4) / (3 / 2)",
+          "trigger": 1664
+        },
+        "k_stable": {
+          "tokens": 2048,
+          "exact": false,
+          "witness": null,
+          "trigger": null
+        }
+      }
+    },
+    {
+      "numbers": [
+        2,
+        5,
+        5,
+        11
+      ],
+      "methods": {
+        "native": {
+          "tokens": 2048,
+          "exact": false,
+          "witness": null,
+          "trigger": null
+        },
+        "learned": {
+          "tokens": 2048,
+          "exact": false,
+          "witness": null,
+          "trigger": null
+        },
+        "regular": {
+          "tokens": 2048,
+          "exact": false,
+          "witness": null,
+          "trigger": null
+        },
+        "current_status": {
+          "tokens": 2048,
+          "exact": false,
+          "witness": null,
+          "trigger": null
+        },
+        "k_stable": {
+          "tokens": 2048,
+          "exact": false,
+          "witness": null,
+          "trigger": null
+        }
+      }
+    },
+    {
+      "numbers": [
+        5,
+        5,
+        12,
+        12
+      ],
+      "methods": {
+        "native": {
+          "tokens": 2048,
+          "exact": false,
+          "witness": null,
+          "trigger": null
+        },
+        "learned": {
+          "tokens": 512,
+          "exact": true,
+          "witness": "5 * 5 - (12 / 12)",
+          "trigger": 512
+        },
+        "regular": {
+          "tokens": 896,
+          "exact": true,
+          "witness": "5 * 5 - (12 / 12)",
+          "trigger": 896
+        },
+        "current_status": {
+          "tokens": 512,
+          "exact": true,
+          "witness": "5 * 5 - (12 / 12)",
+          "trigger": 512
+        },
+        "k_stable": {
+          "tokens": 2048,
+          "exact": false,
+          "witness": null,
+          "trigger": null
+        }
+      }
+    },
+    {
+      "numbers": [
+        4,
+        5,
+        5,
+        9
+      ],
+      "methods": {
+        "native": {
+          "tokens": 2048,
+          "exact": false,
+          "witness": null,
+          "trigger": null
+        },
+        "learned": {
+          "tokens": 512,
+          "exact": true,
+          "witness": "4*5 + (9 -5)",
+          "trigger": 512
+        },
+        "regular": {
+          "tokens": 896,
+          "exact": true,
+          "witness": "4*5 + (9 -5)",
+          "trigger": 896
+        },
+        "current_status": {
+          "tokens": 512,
+          "exact": true,
+          "witness": "4*5 + (9 -5)",
+          "trigger": 512
+        },
+        "k_stable": {
+          "tokens": 2048,
+          "exact": false,
+          "witness": null,
+          "trigger": 1889
+        }
+      }
+    },
+    {
+      "numbers": [
+        3,
+        3,
+        9,
+        9
+      ],
+      "methods": {
+        "native": {
+          "tokens": 2006,
+          "exact": true,
+          "witness": "9 * 3 - ((9)/(3))",
+          "trigger": null
+        },
+        "learned": {
+          "tokens": 1408,
+          "exact": true,
+          "witness": "9 * 3 - 9 / 3",
+          "trigger": 1408
+        },
+        "regular": {
+          "tokens": 896,
+          "exact": true,
+          "witness": "9 * 3 - 9 / 3",
+          "trigger": 896
+        },
+        "current_status": {
+          "tokens": 896,
+          "exact": true,
+          "witness": "9 * 3 - 9 / 3",
+          "trigger": 896
+        },
+        "k_stable": {
+          "tokens": 1443,
+          "exact": true,
+          "witness": "9 * 3 - ((9)/(3))",
+          "trigger": 1189
+        }
+      }
+    },
+    {
+      "numbers": [
+        2,
+        5,
+        7,
+        7
+      ],
+      "methods": {
+        "native": {
+          "tokens": 2048,
+          "exact": false,
+          "witness": null,
+          "trigger": null
+        },
+        "learned": {
+          "tokens": 1408,
+          "exact": true,
+          "witness": "5 * 2 + 7 + 7",
+          "trigger": 1408
+        },
+        "regular": {
+          "tokens": 896,
+          "exact": true,
+          "witness": "5 * 2 + 7 + 7",
+          "trigger": 896
+        },
+        "current_status": {
+          "tokens": 896,
+          "exact": true,
+          "witness": "5 * 2 + 7 + 7",
+          "trigger": 896
+        },
+        "k_stable": {
+          "tokens": 1213,
+          "exact": true,
+          "witness": "5 * 2 + 7 + 7",
+          "trigger": 974
+        }
+      }
+    },
+    {
+      "numbers": [
+        4,
+        7,
+        7,
+        8
+      ],
+      "methods": {
+        "native": {
+          "tokens": 2048,
+          "exact": false,
+          "witness": null,
+          "trigger": null
+        },
+        "learned": {
+          "tokens": 2048,
+          "exact": false,
+          "witness": null,
+          "trigger": null
+        },
+        "regular": {
+          "tokens": 2048,
+          "exact": false,
+          "witness": null,
+          "trigger": null
+        },
+        "current_status": {
+          "tokens": 2048,
+          "exact": false,
+          "witness": null,
+          "trigger": null
+        },
+        "k_stable": {
+          "tokens": 2048,
+          "exact": false,
+          "witness": null,
+          "trigger": null
+        }
+      }
+    },
+    {
+      "numbers": [
+        1,
+        3,
+        3,
+        3
+      ],
+      "methods": {
+        "native": {
+          "tokens": 2048,
+          "exact": false,
+          "witness": null,
+          "trigger": null
+        },
+        "learned": {
+          "tokens": 2048,
+          "exact": false,
+          "witness": null,
+          "trigger": null
+        },
+        "regular": {
+          "tokens": 2048,
+          "exact": false,
+          "witness": null,
+          "trigger": null
+        },
+        "current_status": {
+          "tokens": 2048,
+          "exact": false,
+          "witness": null,
+          "trigger": null
+        },
+        "k_stable": {
+          "tokens": 2048,
+          "exact": false,
+          "witness": null,
+          "trigger": null
+        }
+      }
+    },
+    {
+      "numbers": [
+        8,
+        11,
+        12,
+        12
+      ],
+      "methods": {
+        "native": {
+          "tokens": 2048,
+          "exact": false,
+          "witness": null,
+          "trigger": null
+        },
+        "learned": {
+          "tokens": 2048,
+          "exact": false,
+          "witness": null,
+          "trigger": null
+        },
+        "regular": {
+          "tokens": 2048,
+          "exact": false,
+          "witness": null,
+          "trigger": null
+        },
+        "current_status": {
+          "tokens": 2048,
+          "exact": false,
+          "witness": null,
+          "trigger": null
+        },
+        "k_stable": {
+          "tokens": 2048,
+          "exact": false,
+          "witness": null,
+          "trigger": null
+        }
+      }
+    },
+    {
+      "numbers": [
+        3,
+        7,
+        10,
+        11
+      ],
+      "methods": {
+        "native": {
+          "tokens": 2048,
+          "exact": false,
+          "witness": null,
+          "trigger": null
+        },
+        "learned": {
+          "tokens": 512,
+          "exact": true,
+          "witness": "(11 - 3) * (10 - 7)",
+          "trigger": 512
+        },
+        "regular": {
+          "tokens": 896,
+          "exact": true,
+          "witness": "(11 - 3) * (10 - 7)",
+          "trigger": 896
+        },
+        "current_status": {
+          "tokens": 512,
+          "exact": true,
+          "witness": "(11 - 3) * (10 - 7)",
+          "trigger": 512
+        },
+        "k_stable": {
+          "tokens": 759,
+          "exact": true,
+          "witness": "(11 - 3) * (10 - 7)",
+          "trigger": 499
+        }
+      }
+    },
+    {
+      "numbers": [
+        1,
+        2,
+        9,
+        11
+      ],
+      "methods": {
+        "native": {
+          "tokens": 2048,
+          "exact": false,
+          "witness": null,
+          "trigger": null
+        },
+        "learned": {
+          "tokens": 1792,
+          "exact": true,
+          "witness": "(1 + 2) * 11 - 9",
+          "trigger": 1792
+        },
+        "regular": {
+          "tokens": 1792,
+          "exact": true,
+          "witness": "(1 + 2) * 11 - 9",
+          "trigger": 1792
+        },
+        "current_status": {
+          "tokens": 2048,
+          "exact": false,
+          "witness": null,
+          "trigger": null
+        },
+        "k_stable": {
+          "tokens": 2048,
+          "exact": false,
+          "witness": null,
+          "trigger": null
+        }
+      }
+    },
+    {
+      "numbers": [
+        3,
+        5,
+        6,
+        6
+      ],
+      "methods": {
+        "native": {
+          "tokens": 1709,
+          "exact": true,
+          "witness": "(6 + 6) * (5 - 3)",
+          "trigger": null
+        },
+        "learned": {
+          "tokens": 1408,
+          "exact": true,
+          "witness": "(6 + 6) * (5 - 3)",
+          "trigger": 1408
+        },
+        "regular": {
+          "tokens": 1709,
+          "exact": true,
+          "witness": "(6 + 6) * (5 - 3)",
+          "trigger": null
+        },
+        "current_status": {
+          "tokens": 1709,
+          "exact": true,
+          "witness": "(6 + 6) * (5 - 3)",
+          "trigger": null
+        },
+        "k_stable": {
+          "tokens": 1709,
+          "exact": true,
+          "witness": "(6 + 6) * (5 - 3)",
+          "trigger": null
+        }
+      }
+    },
+    {
+      "numbers": [
+        1,
+        8,
+        11,
+        12
+      ],
+      "methods": {
+        "native": {
+          "tokens": 2048,
+          "exact": false,
+          "witness": null,
+          "trigger": null
+        },
+        "learned": {
+          "tokens": 1408,
+          "exact": true,
+          "witness": "12 * (11 - 8 - 1)",
+          "trigger": 1408
+        },
+        "regular": {
+          "tokens": 1792,
+          "exact": true,
+          "witness": "12 * (11 - 8 - 1)",
+          "trigger": 1792
+        },
+        "current_status": {
+          "tokens": 1664,
+          "exact": true,
+          "witness": "12 * (11 - 8 - 1)",
+          "trigger": 1664
+        },
+        "k_stable": {
+          "tokens": 1662,
+          "exact": false,
+          "witness": null,
+          "trigger": 1370
+        }
+      }
+    },
+    {
+      "numbers": [
+        3,
+        5,
+        5,
+        8
+      ],
+      "methods": {
+        "native": {
+          "tokens": 2048,
+          "exact": false,
+          "witness": null,
+          "trigger": null
+        },
+        "learned": {
+          "tokens": 512,
+          "exact": true,
+          "witness": "3*8 + (5-5)",
+          "trigger": 512
+        },
+        "regular": {
+          "tokens": 896,
+          "exact": true,
+          "witness": "3*8 + (5-5)",
+          "trigger": 896
+        },
+        "current_status": {
+          "tokens": 512,
+          "exact": true,
+          "witness": "3*8 + (5-5)",
+          "trigger": 512
+        },
+        "k_stable": {
+          "tokens": 1874,
+          "exact": true,
+          "witness": "3 * 8 + 5 - 5",
+          "trigger": 1630
+        }
+      }
+    },
+    {
+      "numbers": [
+        1,
+        4,
+        7,
+        12
+      ],
+      "methods": {
+        "native": {
+          "tokens": 2048,
+          "exact": false,
+          "witness": null,
+          "trigger": null
+        },
+        "learned": {
+          "tokens": 512,
+          "exact": true,
+          "witness": "12 * (7 - 4 - 1)",
+          "trigger": 512
+        },
+        "regular": {
+          "tokens": 896,
+          "exact": true,
+          "witness": "12 * (7 - 4 - 1)",
+          "trigger": 896
+        },
+        "current_status": {
+          "tokens": 512,
+          "exact": true,
+          "witness": "12 * (7 - 4 - 1)",
+          "trigger": 512
+        },
+        "k_stable": {
+          "tokens": 1744,
+          "exact": true,
+          "witness": "12 + 4 + 7 + 1",
+          "trigger": 1439
+        }
+      }
+    },
+    {
+      "numbers": [
+        2,
+        6,
+        6,
+        8
+      ],
+      "methods": {
+        "native": {
+          "tokens": 2048,
+          "exact": false,
+          "witness": null,
+          "trigger": null
+        },
+        "learned": {
+          "tokens": 1408,
+          "exact": true,
+          "witness": "(8 - 6) * 6 * 2",
+          "trigger": 1408
+        },
+        "regular": {
+          "tokens": 896,
+          "exact": true,
+          "witness": "(8 - 6) * 6 * 2",
+          "trigger": 896
+        },
+        "current_status": {
+          "tokens": 896,
+          "exact": true,
+          "witness": "(8 - 6) * 6 * 2",
+          "trigger": 896
+        },
+        "k_stable": {
+          "tokens": 1399,
+          "exact": true,
+          "witness": "(8 - 6) * 6 * 2",
+          "trigger": 1105
+        }
+      }
+    },
+    {
+      "numbers": [
+        3,
+        4,
+        10,
+        13
+      ],
+      "methods": {
+        "native": {
+          "tokens": 2048,
+          "exact": false,
+          "witness": null,
+          "trigger": null
+        },
+        "learned": {
+          "tokens": 512,
+          "exact": true,
+          "witness": "4*(13 - 10 + 3)",
+          "trigger": 512
+        },
+        "regular": {
+          "tokens": 896,
+          "exact": true,
+          "witness": "4*(13 - 10 + 3)",
+          "trigger": 896
+        },
+        "current_status": {
+          "tokens": 512,
+          "exact": true,
+          "witness": "4*(13 - 10 + 3)",
+          "trigger": 512
+        },
+        "k_stable": {
+          "tokens": 2048,
+          "exact": false,
+          "witness": null,
+          "trigger": null
+        }
+      }
+    },
+    {
+      "numbers": [
+        3,
+        3,
+        4,
+        8
+      ],
+      "methods": {
+        "native": {
+          "tokens": 2048,
+          "exact": false,
+          "witness": null,
+          "trigger": null
+        },
+        "learned": {
+          "tokens": 1408,
+          "exact": true,
+          "witness": "3 * 8 * (4 - 3)",
+          "trigger": 1408
+        },
+        "regular": {
+          "tokens": 896,
+          "exact": true,
+          "witness": "3 * 8 * (4 - 3)",
+          "trigger": 896
+        },
+        "current_status": {
+          "tokens": 896,
+          "exact": true,
+          "witness": "3 * 8 * (4 - 3)",
+          "trigger": 896
+        },
+        "k_stable": {
+          "tokens": 1564,
+          "exact": true,
+          "witness": "3 * 8 * (4 - 3)",
+          "trigger": 1233
+        }
+      }
+    },
+    {
+      "numbers": [
+        2,
+        3,
+        10,
+        10
+      ],
+      "methods": {
+        "native": {
+          "tokens": 2048,
+          "exact": false,
+          "witness": null,
+          "trigger": null
+        },
+        "learned": {
+          "tokens": 2048,
+          "exact": false,
+          "witness": null,
+          "trigger": null
+        },
+        "regular": {
+          "tokens": 2048,
+          "exact": false,
+          "witness": null,
+          "trigger": null
+        },
+        "current_status": {
+          "tokens": 2048,
+          "exact": false,
+          "witness": null,
+          "trigger": null
+        },
+        "k_stable": {
+          "tokens": 2048,
+          "exact": false,
+          "witness": null,
+          "trigger": null
+        }
+      }
+    },
+    {
+      "numbers": [
+        5,
+        9,
+        10,
+        11
+      ],
+      "methods": {
+        "native": {
+          "tokens": 2048,
+          "exact": false,
+          "witness": null,
+          "trigger": null
+        },
+        "learned": {
+          "tokens": 512,
+          "exact": true,
+          "witness": "5 * 9 - 10 - 11",
+          "trigger": 512
+        },
+        "regular": {
+          "tokens": 896,
+          "exact": true,
+          "witness": "5 * 9 - 10 - 11",
+          "trigger": 896
+        },
+        "current_status": {
+          "tokens": 512,
+          "exact": true,
+          "witness": "5 * 9 - 10 - 11",
+          "trigger": 512
+        },
+        "k_stable": {
+          "tokens": 887,
+          "exact": true,
+          "witness": "5 * 9 - 10 - 11",
+          "trigger": 591
+        }
+      }
+    },
+    {
+      "numbers": [
+        4,
+        4,
+        4,
+        7
+      ],
+      "methods": {
+        "native": {
+          "tokens": 1553,
+          "exact": true,
+          "witness": "(7 - (4 / 4)) * 4",
+          "trigger": null
+        },
+        "learned": {
+          "tokens": 512,
+          "exact": true,
+          "witness": "(7 - (4 / 4)) * 4",
+          "trigger": 512
+        },
+        "regular": {
+          "tokens": 896,
+          "exact": true,
+          "witness": "(7 - (4 / 4)) * 4",
+          "trigger": 896
+        },
+        "current_status": {
+          "tokens": 512,
+          "exact": true,
+          "witness": "(7 - (4 / 4)) * 4",
+          "trigger": 512
+        },
+        "k_stable": {
+          "tokens": 1553,
+          "exact": true,
+          "witness": "(7 - (4 / 4)) * 4",
+          "trigger": null
+        }
+      }
+    },
+    {
+      "numbers": [
+        8,
+        9,
+        10,
+        13
+      ],
+      "methods": {
+        "native": {
+          "tokens": 2048,
+          "exact": false,
+          "witness": null,
+          "trigger": null
+        },
+        "learned": {
+          "tokens": 1408,
+          "exact": true,
+          "witness": "13 + 10 + 9 - 8",
+          "trigger": 1408
+        },
+        "regular": {
+          "tokens": 1792,
+          "exact": true,
+          "witness": "13 + 10 + 9 - 8",
+          "trigger": 1792
+        },
+        "current_status": {
+          "tokens": 1664,
+          "exact": true,
+          "witness": "13 + 10 + 9 - 8",
+          "trigger": 1664
+        },
+        "k_stable": {
+          "tokens": 1843,
+          "exact": true,
+          "witness": "13 + 10 + 9 - 8",
+          "trigger": 1612
+        }
+      }
+    },
+    {
+      "numbers": [
+        2,
+        2,
+        9,
+        12
+      ],
+      "methods": {
+        "native": {
+          "tokens": 2048,
+          "exact": false,
+          "witness": null,
+          "trigger": null
+        },
+        "learned": {
+          "tokens": 1792,
+          "exact": true,
+          "witness": "9 * 2 + 12 / 2",
+          "trigger": 1792
+        },
+        "regular": {
+          "tokens": 1792,
+          "exact": true,
+          "witness": "9 * 2 + 12 / 2",
+          "trigger": 1792
+        },
+        "current_status": {
+          "tokens": 1664,
+          "exact": true,
+          "witness": "9 * 2 + 12 / 2",
+          "trigger": 1664
+        },
+        "k_stable": {
+          "tokens": 2048,
+          "exact": false,
+          "witness": null,
+          "trigger": null
+        }
+      }
+    },
+    {
+      "numbers": [
+        6,
+        6,
+        10,
+        13
+      ],
+      "methods": {
+        "native": {
+          "tokens": 2048,
+          "exact": false,
+          "witness": null,
+          "trigger": null
+        },
+        "learned": {
+          "tokens": 1408,
+          "exact": true,
+          "witness": "(13 - 10) * 6 + 6",
+          "trigger": 1408
+        },
+        "regular": {
+          "tokens": 896,
+          "exact": true,
+          "witness": "(13 - 10) * 6 + 6",
+          "trigger": 896
+        },
+        "current_status": {
+          "tokens": 896,
+          "exact": true,
+          "witness": "(13 - 10) * 6 + 6",
+          "trigger": 896
+        },
+        "k_stable": {
+          "tokens": 1778,
+          "exact": true,
+          "witness": "(13 - 10) * 6 + 6",
+          "trigger": 1501
+        }
+      }
+    },
+    {
+      "numbers": [
+        2,
+        7,
+        10,
+        10
+      ],
+      "methods": {
+        "native": {
+          "tokens": 2048,
+          "exact": false,
+          "witness": null,
+          "trigger": null
+        },
+        "learned": {
+          "tokens": 1792,
+          "exact": true,
+          "witness": "(10 - 7) * (10 - 2)",
+          "trigger": 1792
+        },
+        "regular": {
+          "tokens": 1792,
+          "exact": true,
+          "witness": "(10 - 7) * (10 - 2)",
+          "trigger": 1792
+        },
+        "current_status": {
+          "tokens": 1664,
+          "exact": true,
+          "witness": "(10 - 7) * (10 - 2)",
+          "trigger": 1664
+        },
+        "k_stable": {
+          "tokens": 2048,
+          "exact": false,
+          "witness": null,
+          "trigger": 1776
+        }
+      }
+    }
+  ]
+}
